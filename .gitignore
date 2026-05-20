@@ -1,0 +1,9 @@
+# Data mentah (terlalu besar untuk GitHub)
+*.csv
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
